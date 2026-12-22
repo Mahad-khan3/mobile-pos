@@ -1,8 +1,7 @@
 {
   "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
-    }
+    { "source": "/api/(.*)", "destination": "https://mobile-shop-pos-api.vercel.app/api/$1" },
+    { "source": "/uploads/(.*)", "destination": "https://mobile-shop-pos-api.vercel.app/uploads/$1" },
+    { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
